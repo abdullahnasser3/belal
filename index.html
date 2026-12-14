@@ -659,7 +659,7 @@ body.hide-answers .option-card.is-correct .option-num {
     </div>
 
     <nav class="tabs-bar" aria-label="اختيار الاختبار">
-      <button class="tab-btn active" type="button" data-target="exam1" onclick="selectExam('exam1')">الاختبار الأول (20)</button><button class="tab-btn" type="button" data-target="exam2" onclick="selectExam('exam2')">الاختبار الثاني (20)</button><button class="tab-btn" type="button" data-target="exam3" onclick="selectExam('exam3')">الاختبار الثالث (20)</button><button class="tab-btn" type="button" data-target="exam4" onclick="selectExam('exam4')">الاختبار الرابع (20)</button><button class="tab-btn" type="button" data-target="exam5" onclick="selectExam('exam5')">الاختبار الخامس (20)</button>
+      <button class="tab-btn active" type="button" data-target="exam1" onclick="selectExam('exam1')">الاختبار الأول (20)</button><button class="tab-btn" type="button" data-target="exam2" onclick="selectExam('exam2')">الاختبار الثاني (20)</button><button class="tab-btn" type="button" data-target="exam3" onclick="selectExam('exam3')">الاختبار الثالث (20)</button><button class="tab-btn" type="button" data-target="exam4" onclick="selectExam('exam4')">الاختبار الرابع (20)</button><button class="tab-btn" type="button" data-target="exam5" onclick="selectExam('exam5')">الاختبار الخامس (20)</button><button class="tab-btn" type="button" data-target="baccalaureate" onclick="selectExam('baccalaureate')">توفاس بكالوريا (20)</button>
     </nav>
   </div>
 
@@ -4295,6 +4295,809 @@ if (myWallet &gt; bookPrice) {
     console.log(&quot;يمكنك شراء الكتاب.&quot;);
 } else {
     console.log(&quot;ليس لديك ما يكفي من المال.&quot;);
+}</code></pre></div></div>
+        </div>
+      </div>
+    </article>
+    </section>    <section id="baccalaureate" class="exam-section" data-exam-title="توفاس بكالوريا">
+      <div class="exam-header-card">
+        <div>
+          <h2>توفاس بكالوريا — توفاس بكالوريا (الصف الأول الثانوي) • JavaScript</h2>
+          <div class="exam-meta-line">
+            معرف الاختبار: <code>tofas-baccalaureate</code>
+          </div>
+        </div>
+        <div class="exam-stats">
+          <span class="stat-chip">عدد الأسئلة: 20</span>
+          <span class="stat-chip">درجة النجاح: 12</span>
+          <span class="stat-chip">الحالة: 20 / 20 (نموذج محلول)</span>
+        </div>
+      </div>
+          <article class="question-card">
+      <header class="question-header">
+        <div class="question-title-wrap">
+          <span class="q-badge">س1</span>
+          <h3 class="q-prompt">حدد البرنامج الذي يقوم بإخراج ما يلي:</h3>
+        </div>
+        <div class="q-meta">
+          <span class="answer-summary">الإجابة: <strong>2</strong></span>
+        </div>
+      </header>
+      <div class="question-body">
+        <div class="question-content"><pre class="output-block" dir="auto">3</pre></div>
+        <div class="options-grid cols-2">
+          <div class="option-card" data-correct="false"><div class="option-header"><span class="option-num">1</span></div><div class="option-body"><pre class="code-block" dir="ltr"><code>let num1 = 18;
+let num2 = 15;
+
+num1 - num2;</code></pre></div></div><div class="option-card is-correct" data-correct="true"><div class="option-header"><span class="option-num">2</span><span class="correct-pill">✓ الإجابة الصحيحة</span></div><div class="option-body"><pre class="code-block" dir="ltr"><code>let num1 = 18;
+let num2 = 15;
+
+console.log(num1 - num2);</code></pre></div></div><div class="option-card" data-correct="false"><div class="option-header"><span class="option-num">3</span></div><div class="option-body"><pre class="code-block" dir="ltr"><code>let num1 = 18;
+let num2 = 15;
+
+console.log(num1 / num2);</code></pre></div></div><div class="option-card" data-correct="false"><div class="option-header"><span class="option-num">4</span></div><div class="option-body"><pre class="code-block" dir="ltr"><code>let num1 = 18;
+let num2 = 15;
+
+console.log(num1 + num2);</code></pre></div></div>
+        </div>
+      </div>
+    </article>    <article class="question-card">
+      <header class="question-header">
+        <div class="question-title-wrap">
+          <span class="q-badge">س2</span>
+          <h3 class="q-prompt">حدد البرنامج الذي يقوم بإخراج ما يلي:</h3>
+        </div>
+        <div class="q-meta">
+          <span class="answer-summary">الإجابة: <strong>1</strong></span>
+        </div>
+      </header>
+      <div class="question-body">
+        <div class="question-content"><pre class="output-block" dir="auto">عدد البرتقال يساوي عدد التفاح</pre></div>
+        <div class="options-grid cols-2">
+          <div class="option-card is-correct" data-correct="true"><div class="option-header"><span class="option-num">1</span><span class="correct-pill">✓ الإجابة الصحيحة</span></div><div class="option-body"><pre class="code-block" dir="ltr"><code>let orangeNum = 10;
+let appleNum = 10;
+
+if (orangeNum == appleNum) {
+    console.log(&quot;عدد البرتقال يساوي عدد التفاح&quot;);
+}</code></pre></div></div><div class="option-card" data-correct="false"><div class="option-header"><span class="option-num">2</span></div><div class="option-body"><pre class="code-block" dir="ltr"><code>let orangeNum = 10;
+let appleNum = 10;
+
+if (orangeNum == appleNum) {
+    &quot;عدد البرتقال يساوي عدد التفاح&quot;;
+}</code></pre></div></div><div class="option-card" data-correct="false"><div class="option-header"><span class="option-num">3</span></div><div class="option-body"><pre class="code-block" dir="ltr"><code>let orangeNum = 10;
+let appleNum = 10;
+
+if (orangeNum &gt; appleNum) {
+    console.log(&quot;عدد البرتقال يساوي عدد التفاح&quot;);
+}</code></pre></div></div><div class="option-card" data-correct="false"><div class="option-header"><span class="option-num">4</span></div><div class="option-body"><pre class="code-block" dir="ltr"><code>let orangeNum = 10;
+let appleNum = 10;
+
+if (orangeNum &lt; appleNum) {
+    console.log(&quot;عدد البرتقال يساوي عدد التفاح&quot;);
+}</code></pre></div></div>
+        </div>
+      </div>
+    </article>    <article class="question-card">
+      <header class="question-header">
+        <div class="question-title-wrap">
+          <span class="q-badge">س3</span>
+          <h3 class="q-prompt">حدد البرنامج الذي يقوم بإخراج ما يلي:</h3>
+        </div>
+        <div class="q-meta">
+          <span class="answer-summary">الإجابة: <strong>2</strong></span>
+        </div>
+      </header>
+      <div class="question-body">
+        <div class="question-content"><pre class="output-block" dir="auto">تم تحديث نتيجة الرياضيات.
+النتيجة الإجمالية هي كما يلي:
+180</pre></div>
+        <div class="options-grid cols-2">
+          <div class="option-card" data-correct="false"><div class="option-header"><span class="option-num">1</span></div><div class="option-body"><pre class="code-block" dir="ltr"><code>let mathScore = 90;
+let englishScore = 80;
+let totalScore = 0;
+console.log(&quot;تم تحديث نتيجة الرياضيات.&quot;);
+mathScore = 100;
+totalScore = mathScore - englishScore;
+console.log(&quot;النتيجة الإجمالية هي كما يلي:&quot;);
+console.log(totalScore);</code></pre></div></div><div class="option-card is-correct" data-correct="true"><div class="option-header"><span class="option-num">2</span><span class="correct-pill">✓ الإجابة الصحيحة</span></div><div class="option-body"><pre class="code-block" dir="ltr"><code>let mathScore = 90;
+let englishScore = 80;
+let totalScore = 0;
+console.log(&quot;تم تحديث نتيجة الرياضيات.&quot;);
+mathScore = 100;
+totalScore = mathScore + englishScore;
+console.log(&quot;النتيجة الإجمالية هي كما يلي:&quot;);
+console.log(totalScore);</code></pre></div></div><div class="option-card" data-correct="false"><div class="option-header"><span class="option-num">3</span></div><div class="option-body"><pre class="code-block" dir="ltr"><code>let mathScore = 90;
+let englishScore = 80;
+let totalScore = 0;
+console.log(&quot;تم تحديث نتيجة الرياضيات.&quot;);
+mathScore &gt; 100;
+totalScore &gt; mathScore + englishScore;
+console.log(&quot;النتيجة الإجمالية هي كما يلي:&quot;);
+console.log(totalScore);</code></pre></div></div><div class="option-card" data-correct="false"><div class="option-header"><span class="option-num">4</span></div><div class="option-body"><pre class="code-block" dir="ltr"><code>let mathScore = 90;
+let englishScore = 80;
+let totalScore = 0;
+console.log(&quot;تم تحديث نتيجة الرياضيات.&quot;);
+mathScore == 100;
+totalScore = mathScore + englishScore;
+console.log(&quot;النتيجة الإجمالية هي كما يلي:&quot;);
+console.log(totalScore);</code></pre></div></div>
+        </div>
+      </div>
+    </article>    <article class="question-card">
+      <header class="question-header">
+        <div class="question-title-wrap">
+          <span class="q-badge">س4</span>
+          <h3 class="q-prompt">حدد البرنامج الذي يقوم بإخراج ما يلي:</h3>
+        </div>
+        <div class="q-meta">
+          <span class="answer-summary">الإجابة: <strong>4</strong></span>
+        </div>
+      </header>
+      <div class="question-body">
+        <div class="question-content"><pre class="output-block" dir="auto">زيادة عن السعة الاستيعابية</pre></div>
+        <div class="options-grid cols-2">
+          <div class="option-card" data-correct="false"><div class="option-header"><span class="option-num">1</span></div><div class="option-body"><pre class="code-block" dir="ltr"><code>let passengers = 12;
+let additionalPassengers = 4;
+let capacity = 15;
+if ((passengers - additionalPassengers) &gt; capacity) {
+    console.log(&quot;زيادة عن السعة الاستيعابية&quot;);
+} else {
+    console.log(&quot;البدء في التحرك.&quot;);
+}</code></pre></div></div><div class="option-card" data-correct="false"><div class="option-header"><span class="option-num">2</span></div><div class="option-body"><pre class="code-block" dir="ltr"><code>let passengers = 12;
+let additionalPassengers = 4;
+let capacity = 15;
+if ((passengers / additionalPassengers) &gt; capacity) {
+    console.log(&quot;زيادة عن السعة الاستيعابية&quot;);
+} else {
+    console.log(&quot;البدء في التحرك.&quot;);
+}</code></pre></div></div><div class="option-card" data-correct="false"><div class="option-header"><span class="option-num">3</span></div><div class="option-body"><pre class="code-block" dir="ltr"><code>let passengers = 12;
+let additionalPassengers = 4;
+let capacity = 15;
+else ((passengers + additionalPassengers) &gt; capacity) {
+    console.log(&quot;زيادة عن السعة الاستيعابية&quot;);
+} else {
+    console.log(&quot;البدء في التحرك.&quot;);
+}</code></pre></div></div><div class="option-card is-correct" data-correct="true"><div class="option-header"><span class="option-num">4</span><span class="correct-pill">✓ الإجابة الصحيحة</span></div><div class="option-body"><pre class="code-block" dir="ltr"><code>let passengers = 12;
+let additionalPassengers = 4;
+let capacity = 15;
+if ((passengers + additionalPassengers) &gt; capacity) {
+    console.log(&quot;زيادة عن السعة الاستيعابية&quot;);
+} else {
+    console.log(&quot;البدء في التحرك.&quot;);
+}</code></pre></div></div>
+        </div>
+      </div>
+    </article>    <article class="question-card">
+      <header class="question-header">
+        <div class="question-title-wrap">
+          <span class="q-badge">س5</span>
+          <h3 class="q-prompt">حدد البرنامج الذي يقوم بإخراج ما يلي:</h3>
+        </div>
+        <div class="q-meta">
+          <span class="answer-summary">الإجابة: <strong>2</strong></span>
+        </div>
+      </header>
+      <div class="question-body">
+        <div class="question-content"><pre class="output-block" dir="auto">15
+الإجابة هي 10 أو أكثر.</pre></div>
+        <div class="options-grid cols-2">
+          <div class="option-card" data-correct="false"><div class="option-header"><span class="option-num">1</span></div><div class="option-body"><pre class="code-block" dir="ltr"><code>let num = 5;
+num = num - 10;
+console.log(num);
+if (num &lt; 10) {
+    console.log(&quot;الإجابة أقل من 10.&quot;);
+} if {
+    console.log(&quot;الإجابة هي 10 أو أكثر.&quot;);
+}</code></pre></div></div><div class="option-card is-correct" data-correct="true"><div class="option-header"><span class="option-num">2</span><span class="correct-pill">✓ الإجابة الصحيحة</span></div><div class="option-body"><pre class="code-block" dir="ltr"><code>let num = 5;
+num = num + 10;
+console.log(num);
+if (num &lt; 10) {
+    console.log(&quot;الإجابة أقل من 10.&quot;);
+} else {
+    console.log(&quot;الإجابة هي 10 أو أكثر.&quot;);
+}</code></pre></div></div><div class="option-card" data-correct="false"><div class="option-header"><span class="option-num">3</span></div><div class="option-body"><pre class="code-block" dir="ltr"><code>let num = 5;
+num = num + 10;
+console.log(num);
+if (num &lt; 10) {
+    console.log(&quot;الإجابة أقل من 10.&quot;);
+} if {
+    console.log(&quot;الإجابة هي 10 أو أكثر.&quot;);
+}</code></pre></div></div><div class="option-card" data-correct="false"><div class="option-header"><span class="option-num">4</span></div><div class="option-body"><pre class="code-block" dir="ltr"><code>let num = 5;
+num = num - 10;
+console.log(num);
+if (num &lt; 10) {
+    console.log(&quot;الإجابة أقل من 10.&quot;);
+} else {
+    console.log(&quot;الإجابة هي 10 أو أكثر.&quot;);
+}</code></pre></div></div>
+        </div>
+      </div>
+    </article>    <article class="question-card">
+      <header class="question-header">
+        <div class="question-title-wrap">
+          <span class="q-badge">س6</span>
+          <h3 class="q-prompt">حدد البرنامج الذي يقوم بإخراج ما يلي:</h3>
+        </div>
+        <div class="q-meta">
+          <span class="answer-summary">الإجابة: <strong>4</strong></span>
+        </div>
+      </header>
+      <div class="question-body">
+        <div class="question-content"><pre class="output-block" dir="auto">مفتوح</pre></div>
+        <div class="options-grid cols-2">
+          <div class="option-card" data-correct="false"><div class="option-header"><span class="option-num">1</span></div><div class="option-body"><pre class="code-block" dir="ltr"><code>let num1 = 5; let num2 = 7;
+let num3 = 5; let key = 17;
+if ((num1 + num2 + num3) &gt; key) {
+    console.log(&quot;مفتوح&quot;);
+} else {
+    console.log(&quot;الرقم غير صحيح&quot;);
+}</code></pre></div></div><div class="option-card" data-correct="false"><div class="option-header"><span class="option-num">2</span></div><div class="option-body"><pre class="code-block" dir="ltr"><code>let num1 = 5; let num2 = 7;
+let num3 = 5; let key = 17;
+if ((num1 * num2 * num3) &lt; key) {
+    console.log(&quot;مفتوح&quot;);
+} else {
+    console.log(&quot;الرقم غير صحيح&quot;);
+}</code></pre></div></div><div class="option-card" data-correct="false"><div class="option-header"><span class="option-num">3</span></div><div class="option-body"><pre class="code-block" dir="ltr"><code>let num1 = 5; let num2 = 7;
+let num3 = 5; let key = 17;
+if ((num1 + num2 + num3) &lt; key) {
+    console.log(&quot;مفتوح&quot;);
+} else {
+    console.log(&quot;الرقم غير صحيح&quot;);
+}</code></pre></div></div><div class="option-card is-correct" data-correct="true"><div class="option-header"><span class="option-num">4</span><span class="correct-pill">✓ الإجابة الصحيحة</span></div><div class="option-body"><pre class="code-block" dir="ltr"><code>let num1 = 5; let num2 = 7;
+let num3 = 5; let key = 17;
+if ((num1 + num2 + num3) == key) {
+    console.log(&quot;مفتوح&quot;);
+} else {
+    console.log(&quot;الرقم غير صحيح&quot;);
+}</code></pre></div></div>
+        </div>
+      </div>
+    </article>    <article class="question-card">
+      <header class="question-header">
+        <div class="question-title-wrap">
+          <span class="q-badge">س7</span>
+          <h3 class="q-prompt">حدد البرنامج الذي يقوم بإخراج ما يلي:</h3>
+        </div>
+        <div class="q-meta">
+          <span class="answer-summary">الإجابة: <strong>3</strong></span>
+        </div>
+      </header>
+      <div class="question-body">
+        <div class="question-content"><pre class="output-block" dir="auto">سأشتري المزيد من الكعك.</pre></div>
+        <div class="options-grid cols-2">
+          <div class="option-card" data-correct="false"><div class="option-header"><span class="option-num">1</span></div><div class="option-body"><pre class="code-block" dir="ltr"><code>let cakeNum = 5;
+let neededCake = 0;
+neededCake = cakeNum * 2;
+if (neededCake &lt; cakeNum) {
+    console.log(&quot;سأشتري المزيد من الكعك.&quot;);
+} else {
+    console.log(&quot;الكعك المتوفر لدينا يكفي.&quot;);
+}</code></pre></div></div><div class="option-card" data-correct="false"><div class="option-header"><span class="option-num">2</span></div><div class="option-body"><pre class="code-block" dir="ltr"><code>let cakeNum = 5;
+let neededCake = 0;
+neededCake = cakeNum 2;
+if (neededCake == cakeNum) {
+    console.log(&quot;سأشتري المزيد من الكعك.&quot;);
+} else {
+    console.log(&quot;الكعك المتوفر لدينا يكفي.&quot;);
+}</code></pre></div></div><div class="option-card is-correct" data-correct="true"><div class="option-header"><span class="option-num">3</span><span class="correct-pill">✓ الإجابة الصحيحة</span></div><div class="option-body"><pre class="code-block" dir="ltr"><code>let cakeNum = 5;
+let neededCake = 0;
+neededCake = cakeNum * 2;
+if (neededCake &gt; cakeNum) {
+    console.log(&quot;سأشتري المزيد من الكعك.&quot;);
+} else {
+    console.log(&quot;الكعك المتوفر لدينا يكفي.&quot;);
+}</code></pre></div></div><div class="option-card" data-correct="false"><div class="option-header"><span class="option-num">4</span></div><div class="option-body"><pre class="code-block" dir="ltr"><code>let cakeNum = 5;
+let neededCake = 0;
+neededCake = cakeNum * 2;
+if (neededCake == cakeNum) {
+    console.log(&quot;سأشتري المزيد من الكعك.&quot;);
+} else {
+    console.log(&quot;الكعك المتوفر لدينا يكفي.&quot;);
+}</code></pre></div></div>
+        </div>
+      </div>
+    </article>    <article class="question-card">
+      <header class="question-header">
+        <div class="question-title-wrap">
+          <span class="q-badge">س8</span>
+          <h3 class="q-prompt">حدد البرنامج الذي يقوم بإخراج ما يلي:</h3>
+        </div>
+        <div class="q-meta">
+          <span class="answer-summary">الإجابة: <strong>3</strong></span>
+        </div>
+      </header>
+      <div class="question-body">
+        <div class="question-content"><pre class="output-block" dir="auto">هذه هي القائمة الحالية.
+أرز بالكاري
+القائمة سوف تتغير.
+طبق النودلز</pre></div>
+        <div class="options-grid cols-2">
+          <div class="option-card" data-correct="false"><div class="option-header"><span class="option-num">1</span></div><div class="option-body"><pre class="code-block" dir="ltr"><code>let menu = &quot;أرز بالكاري&quot;;
+console.log(&quot;هذه هي القائمة الحالية.&quot;);
+console.log(menu);
+menu - &quot;طبق النودلز&quot;;
+console.log(&quot;القائمة سوف تتغير.&quot;);
+console.log(menu);</code></pre></div></div><div class="option-card" data-correct="false"><div class="option-header"><span class="option-num">2</span></div><div class="option-body"><pre class="code-block" dir="ltr"><code>let menu - &quot;أرز بالكاري&quot;;
+console.log(&quot;هذه هي القائمة الحالية.&quot;);
+console.log(menu);
+menu = &quot;طبق النودلز&quot;;
+console.log(&quot;القائمة سوف تتغير.&quot;);
+console.log(menu);</code></pre></div></div><div class="option-card is-correct" data-correct="true"><div class="option-header"><span class="option-num">3</span><span class="correct-pill">✓ الإجابة الصحيحة</span></div><div class="option-body"><pre class="code-block" dir="ltr"><code>let menu = &quot;أرز بالكاري&quot;;
+console.log(&quot;هذه هي القائمة الحالية.&quot;);
+console.log(menu);
+menu = &quot;طبق النودلز&quot;;
+console.log(&quot;القائمة سوف تتغير.&quot;);
+console.log(menu);</code></pre></div></div><div class="option-card" data-correct="false"><div class="option-header"><span class="option-num">4</span></div><div class="option-body"><pre class="code-block" dir="ltr"><code>let menu = &quot;أرز بالكاري&quot;;
+console.log(&quot;هذه هي القائمة الحالية.&quot;);
+console.log(menu);
+menu == &quot;طبق النودلز&quot;;
+console.log(&quot;القائمة سوف تتغير.&quot;);
+console.log(menu);</code></pre></div></div>
+        </div>
+      </div>
+    </article>    <article class="question-card">
+      <header class="question-header">
+        <div class="question-title-wrap">
+          <span class="q-badge">س9</span>
+          <h3 class="q-prompt">حدد البرنامج الذي يقوم بإخراج ما يلي:</h3>
+        </div>
+        <div class="q-meta">
+          <span class="answer-summary">الإجابة: <strong>4</strong></span>
+        </div>
+      </header>
+      <div class="question-body">
+        <div class="question-content"><pre class="output-block" dir="auto">إنه الموسم الذي تزدهر فيه أزهار الكرز.</pre></div>
+        <div class="options-grid cols-2">
+          <div class="option-card" data-correct="false"><div class="option-header"><span class="option-num">1</span></div><div class="option-body"><pre class="code-block" dir="ltr"><code>let season = &quot;الصيف&quot;;
+
+if (season == &quot;الربيع&quot;) {
+    console.log(&quot;إنه الموسم الذي تزدهر فيه أزهار الكرز.&quot;);
+}</code></pre></div></div><div class="option-card" data-correct="false"><div class="option-header"><span class="option-num">2</span></div><div class="option-body"><pre class="code-block" dir="ltr"><code>let (season == &quot;الربيع&quot;) {
+    console.log(&quot;إنه الموسم الذي تزدهر فيه أزهار الكرز.&quot;);
+}</code></pre></div></div><div class="option-card" data-correct="false"><div class="option-header"><span class="option-num">3</span></div><div class="option-body"><pre class="code-block" dir="ltr"><code>let &quot;الربيع&quot; = season;
+
+if (season == &quot;الربيع&quot;) {
+    console.log(&quot;إنه الموسم الذي تزدهر فيه أزهار الكرز.&quot;);
+}</code></pre></div></div><div class="option-card is-correct" data-correct="true"><div class="option-header"><span class="option-num">4</span><span class="correct-pill">✓ الإجابة الصحيحة</span></div><div class="option-body"><pre class="code-block" dir="ltr"><code>let season = &quot;الربيع&quot;;
+
+if (season == &quot;الربيع&quot;) {
+    console.log(&quot;إنه الموسم الذي تزدهر فيه أزهار الكرز.&quot;);
+}</code></pre></div></div>
+        </div>
+      </div>
+    </article>    <article class="question-card">
+      <header class="question-header">
+        <div class="question-title-wrap">
+          <span class="q-badge">س10</span>
+          <h3 class="q-prompt">حدد البرنامج الذي يقوم بإخراج ما يلي:</h3>
+        </div>
+        <div class="q-meta">
+          <span class="answer-summary">الإجابة: <strong>1</strong></span>
+        </div>
+      </header>
+      <div class="question-body">
+        <div class="question-content"><pre class="output-block" dir="auto">صباح الخير.</pre></div>
+        <div class="options-grid cols-2">
+          <div class="option-card is-correct" data-correct="true"><div class="option-header"><span class="option-num">1</span><span class="correct-pill">✓ الإجابة الصحيحة</span></div><div class="option-body"><pre class="code-block" dir="ltr"><code>let timeZone = &quot;صباح&quot;;
+if (timeZone == &quot;صباح&quot;) {
+    console.log(&quot;صباح الخير.&quot;);
+} else if (timeZone == &quot;بعد الظهر&quot;) {
+    console.log(&quot;مرحباً.&quot;);
+} else if (timeZone == &quot;مساء&quot;) {
+    console.log(&quot;مساء الخير.&quot;);
+}</code></pre></div></div><div class="option-card" data-correct="false"><div class="option-header"><span class="option-num">2</span></div><div class="option-body"><pre class="code-block" dir="ltr"><code>let timeZone = &quot;صباح&quot;;
+else (timeZone == &quot;صباح&quot;) {
+    console.log(&quot;صباح الخير.&quot;);
+} else if (timeZone == &quot;بعد الظهر&quot;) {
+    console.log(&quot;مرحباً.&quot;);
+} else if (timeZone == &quot;مساء&quot;) {
+    console.log(&quot;مساء الخير.&quot;);
+}</code></pre></div></div><div class="option-card" data-correct="false"><div class="option-header"><span class="option-num">3</span></div><div class="option-body"><pre class="code-block" dir="ltr"><code>let timeZone = &quot;صباح&quot;;
+if (timeZone == &quot;صباح&quot;) {
+    console.log(&quot;صباح الخير.&quot;);
+} else if (timeZone == &quot;بعد الظهر&quot;) {
+    console.log(&quot;مرحباً.&quot;);
+} else (timeZone == &quot;مساء&quot;) {
+    console.log(&quot;مساء الخير.&quot;);
+}</code></pre></div></div><div class="option-card" data-correct="false"><div class="option-header"><span class="option-num">4</span></div><div class="option-body"><pre class="code-block" dir="ltr"><code>let timeZone = &quot;مساء&quot;;
+if (timeZone == &quot;صباح&quot;) {
+    console.log(&quot;صباح الخير.&quot;);
+} else if (timeZone == &quot;بعد الظهر&quot;) {
+    console.log(&quot;مرحباً.&quot;);
+} else if (timeZone == &quot;مساء&quot;) {
+    console.log(&quot;مساء الخير.&quot;);
+}</code></pre></div></div>
+        </div>
+      </div>
+    </article>    <article class="question-card">
+      <header class="question-header">
+        <div class="question-title-wrap">
+          <span class="q-badge">س11</span>
+          <h3 class="q-prompt">حدد البرنامج الذي يقوم بإخراج ما يلي:</h3>
+        </div>
+        <div class="q-meta">
+          <span class="answer-summary">الإجابة: <strong>1</strong></span>
+        </div>
+      </header>
+      <div class="question-body">
+        <div class="question-content"><pre class="output-block" dir="auto">يرجى إجراء الصيانة.</pre></div>
+        <div class="options-grid cols-2">
+          <div class="option-card is-correct" data-correct="true"><div class="option-header"><span class="option-num">1</span><span class="correct-pill">✓ الإجابة الصحيحة</span></div><div class="option-body"><pre class="code-block" dir="ltr"><code>let lampColor = &quot;أصفر&quot;;
+if (lampColor == &quot;أحمر&quot;) {
+    console.log(&quot;خارج الخدمة.&quot;);
+} else if (lampColor == &quot;أصفر&quot;) {
+    console.log(&quot;يرجى إجراء الصيانة.&quot;);
+} else {
+    console.log(&quot;قيد التشغيل.&quot;);
+}</code></pre></div></div><div class="option-card" data-correct="false"><div class="option-header"><span class="option-num">2</span></div><div class="option-body"><pre class="code-block" dir="ltr"><code>let lampColor &gt; &quot;أصفر&quot;;
+if (lampColor == &quot;أحمر&quot;) {
+    console.log(&quot;خارج الخدمة.&quot;);
+} else (lampColor == &quot;أصفر&quot;) {
+    console.log(&quot;يرجى إجراء الصيانة.&quot;);
+} else {
+    console.log(&quot;قيد التشغيل.&quot;);
+}</code></pre></div></div><div class="option-card" data-correct="false"><div class="option-header"><span class="option-num">3</span></div><div class="option-body"><pre class="code-block" dir="ltr"><code>let lampColor = &quot;أصفر&quot;;
+if (lampColor == &quot;أحمر&quot;) {
+    console.log(&quot;خارج الخدمة.&quot;);
+} else (lampColor == &quot;أصفر&quot;) {
+    console.log(&quot;يرجى إجراء الصيانة.&quot;);
+} else {
+    console.log(&quot;قيد التشغيل.&quot;);
+}</code></pre></div></div><div class="option-card" data-correct="false"><div class="option-header"><span class="option-num">4</span></div><div class="option-body"><pre class="code-block" dir="ltr"><code>let lampColor == &quot;أصفر&quot;;
+if (lampColor == &quot;أحمر&quot;) {
+    console.log(&quot;خارج الخدمة.&quot;);
+} else if (lampColor == &quot;أصفر&quot;) {
+    console.log(&quot;يرجى إجراء الصيانة.&quot;);
+} else {
+    console.log(&quot;قيد التشغيل.&quot;);
+}</code></pre></div></div>
+        </div>
+      </div>
+    </article>    <article class="question-card">
+      <header class="question-header">
+        <div class="question-title-wrap">
+          <span class="q-badge">س12</span>
+          <h3 class="q-prompt">حدد البرنامج الذي يقوم بإخراج ما يلي:</h3>
+        </div>
+        <div class="q-meta">
+          <span class="answer-summary">الإجابة: <strong>4</strong></span>
+        </div>
+      </header>
+      <div class="question-body">
+        <div class="question-content"><pre class="output-block" dir="auto">أرض
+سماء</pre></div>
+        <div class="options-grid cols-2">
+          <div class="option-card" data-correct="false"><div class="option-header"><span class="option-num">1</span></div><div class="option-body"><pre class="code-block" dir="ltr"><code>let place = &quot;أرض&quot;;
+console.log(place);
+place = &quot;أرض&quot;;
+let place = &quot;سماء&quot;;
+console.log(place);</code></pre></div></div><div class="option-card" data-correct="false"><div class="option-header"><span class="option-num">2</span></div><div class="option-body"><pre class="code-block" dir="ltr"><code>place = &quot;سماء&quot;;
+console.log(place);
+
+let place = &quot;أرض&quot;;</code></pre></div></div><div class="option-card" data-correct="false"><div class="option-header"><span class="option-num">3</span></div><div class="option-body"><pre class="code-block" dir="ltr"><code>let place = &quot;أرض&quot;;
+console.log(place);
+place == &quot;سماء&quot;;
+console.log(place);</code></pre></div></div><div class="option-card is-correct" data-correct="true"><div class="option-header"><span class="option-num">4</span><span class="correct-pill">✓ الإجابة الصحيحة</span></div><div class="option-body"><pre class="code-block" dir="ltr"><code>let place = &quot;أرض&quot;;
+console.log(place);
+place = &quot;سماء&quot;;
+console.log(place);</code></pre></div></div>
+        </div>
+      </div>
+    </article>    <article class="question-card">
+      <header class="question-header">
+        <div class="question-title-wrap">
+          <span class="q-badge">س13</span>
+          <h3 class="q-prompt">حدد البرنامج الذي يقوم بإخراج ما يلي:</h3>
+        </div>
+        <div class="q-meta">
+          <span class="answer-summary">الإجابة: <strong>2</strong></span>
+        </div>
+      </header>
+      <div class="question-body">
+        <div class="question-content"><pre class="output-block" dir="auto">لا حاجة للشحن.</pre></div>
+        <div class="options-grid cols-2">
+          <div class="option-card" data-correct="false"><div class="option-header"><span class="option-num">1</span></div><div class="option-body"><pre class="code-block" dir="ltr"><code>let battery = 50;
+if {
+    console.log(&quot;يوصى بالشحن.&quot;);
+} if {
+    console.log(&quot;لا حاجة للشحن.&quot;);
+}</code></pre></div></div><div class="option-card is-correct" data-correct="true"><div class="option-header"><span class="option-num">2</span><span class="correct-pill">✓ الإجابة الصحيحة</span></div><div class="option-body"><pre class="code-block" dir="ltr"><code>let battery = 50;
+if (battery &lt; 20) {
+    console.log(&quot;يوصى بالشحن.&quot;);
+} else {
+    console.log(&quot;لا حاجة للشحن.&quot;);
+}</code></pre></div></div><div class="option-card" data-correct="false"><div class="option-header"><span class="option-num">3</span></div><div class="option-body"><pre class="code-block" dir="ltr"><code>let battery = 50;
+if {
+    console.log(&quot;يوصى بالشحن.&quot;);
+} else {
+    console.log(&quot;لا حاجة للشحن.&quot;);
+}</code></pre></div></div><div class="option-card" data-correct="false"><div class="option-header"><span class="option-num">4</span></div><div class="option-body"><pre class="code-block" dir="ltr"><code>let battery = 50;
+if (battery &gt; 20) {
+    console.log(&quot;يوصى بالشحن.&quot;);
+} else {
+    console.log(&quot;لا حاجة للشحن.&quot;);
+}</code></pre></div></div>
+        </div>
+      </div>
+    </article>    <article class="question-card">
+      <header class="question-header">
+        <div class="question-title-wrap">
+          <span class="q-badge">س14</span>
+          <h3 class="q-prompt">حدد البرنامج الذي يقوم بإخراج ما يلي:</h3>
+        </div>
+        <div class="q-meta">
+          <span class="answer-summary">الإجابة: <strong>3</strong></span>
+        </div>
+      </header>
+      <div class="question-body">
+        <div class="question-content"><pre class="output-block" dir="auto">سنصطحبك إلى طاولة.</pre></div>
+        <div class="options-grid cols-2">
+          <div class="option-card" data-correct="false"><div class="option-header"><span class="option-num">1</span></div><div class="option-body"><pre class="code-block" dir="ltr"><code>let peopleNum = 9;
+if (peopleNum &lt; 3) {
+    console.log(&quot;تفضل إلى طاولة عائلية مشتركة.&quot;);
+} else if (peopleNum &gt; 10) {
+    console.log(&quot;سنصطحبك إلى طاولة.&quot;);
+} else {
+    console.log(&quot;سنصطحبك إلى غرفة خاصة.&quot;);
+}</code></pre></div></div><div class="option-card" data-correct="false"><div class="option-header"><span class="option-num">2</span></div><div class="option-body"><pre class="code-block" dir="ltr"><code>let peopleNum = 9;
+if (peopleNum &lt; 3) {
+    console.log(&quot;تفضل إلى طاولة عائلية مشتركة.&quot;);
+} else (peopleNum &lt; 10) {
+    console.log(&quot;سنصطحبك إلى طاولة.&quot;);
+} else {
+    console.log(&quot;سنصطحبك إلى غرفة خاصة.&quot;);
+}</code></pre></div></div><div class="option-card is-correct" data-correct="true"><div class="option-header"><span class="option-num">3</span><span class="correct-pill">✓ الإجابة الصحيحة</span></div><div class="option-body"><pre class="code-block" dir="ltr"><code>let peopleNum = 9;
+if (peopleNum &lt; 3) {
+    console.log(&quot;تفضل إلى طاولة عائلية مشتركة.&quot;);
+} else if (peopleNum &lt; 10) {
+    console.log(&quot;سنصطحبك إلى طاولة.&quot;);
+} else {
+    console.log(&quot;سنصطحبك إلى غرفة خاصة.&quot;);
+}</code></pre></div></div><div class="option-card" data-correct="false"><div class="option-header"><span class="option-num">4</span></div><div class="option-body"><pre class="code-block" dir="ltr"><code>let peopleNum = 9;
+if else (peopleNum &lt; 3) {
+    console.log(&quot;تفضل إلى طاولة عائلية مشتركة.&quot;);
+} else if (peopleNum &lt; 10) {
+    console.log(&quot;سنصطحبك إلى طاولة.&quot;);
+} else {
+    console.log(&quot;سنصطحبك إلى غرفة خاصة.&quot;);
+}</code></pre></div></div>
+        </div>
+      </div>
+    </article>    <article class="question-card">
+      <header class="question-header">
+        <div class="question-title-wrap">
+          <span class="q-badge">س15</span>
+          <h3 class="q-prompt">حدد البرنامج الذي يقوم بإخراج ما يلي:</h3>
+        </div>
+        <div class="q-meta">
+          <span class="answer-summary">الإجابة: <strong>1</strong></span>
+        </div>
+      </header>
+      <div class="question-body">
+        <div class="question-content"><pre class="output-block" dir="auto">يمكنك المتابعة.</pre></div>
+        <div class="options-grid cols-2">
+          <div class="option-card is-correct" data-correct="true"><div class="option-header"><span class="option-num">1</span><span class="correct-pill">✓ الإجابة الصحيحة</span></div><div class="option-body"><pre class="code-block" dir="ltr"><code>let signal = &quot;أحمر&quot;;
+
+if (signal == &quot;أحمر&quot;) {
+    console.log(&quot;يمكنك المتابعة.&quot;);
+}</code></pre></div></div><div class="option-card" data-correct="false"><div class="option-header"><span class="option-num">2</span></div><div class="option-body"><pre class="code-block" dir="ltr"><code>let signal = &quot;أحمر&quot;;
+
+if (signal &lt; &quot;أحمر&quot;) {
+    console.log(&quot;يمكنك المتابعة.&quot;);
+}</code></pre></div></div><div class="option-card" data-correct="false"><div class="option-header"><span class="option-num">3</span></div><div class="option-body"><pre class="code-block" dir="ltr"><code>let signal = &quot;أحمر&quot;;
+
+else (signal == &quot;أخضر&quot;) {
+    console.log(&quot;يمكنك المتابعة.&quot;);
+}</code></pre></div></div><div class="option-card" data-correct="false"><div class="option-header"><span class="option-num">4</span></div><div class="option-body"><pre class="code-block" dir="ltr"><code>let signal = &quot;أحمر&quot;;
+
+if (signal == &quot;أخضر&quot;) {
+    console.log(&quot;يمكنك المتابعة.&quot;);
+}</code></pre></div></div>
+        </div>
+      </div>
+    </article>    <article class="question-card">
+      <header class="question-header">
+        <div class="question-title-wrap">
+          <span class="q-badge">س16</span>
+          <h3 class="q-prompt">حدد البرنامج الذي يقوم بإخراج ما يلي:</h3>
+        </div>
+        <div class="q-meta">
+          <span class="answer-summary">الإجابة: <strong>3</strong></span>
+        </div>
+      </header>
+      <div class="question-body">
+        <div class="question-content"><pre class="output-block" dir="auto">يتوفر خصم.
+إجمالي الفاتورة هو كما يلي.
+5500</pre></div>
+        <div class="options-grid cols-2">
+          <div class="option-card" data-correct="false"><div class="option-header"><span class="option-num">1</span></div><div class="option-body"><pre class="code-block" dir="ltr"><code>let stampNum = 5; let price = 6500;
+console.log(&quot;إجمالي الفاتورة هو كما يلي.&quot;);
+console.log(price);
+if (stampNum == 5) {
+    console.log(&quot;يتوفر خصم.&quot;);
+    price = price - 1000;
+}</code></pre></div></div><div class="option-card" data-correct="false"><div class="option-header"><span class="option-num">2</span></div><div class="option-body"><pre class="code-block" dir="ltr"><code>let stampNum = 5; let price = 6500;
+console.log(&quot;إجمالي الفاتورة هو كما يلي.&quot;);
+console.log(price);
+else (stampNum == 5) {
+    console.log(&quot;يتوفر خصم.&quot;);
+    price = price - 1000;
+}</code></pre></div></div><div class="option-card is-correct" data-correct="true"><div class="option-header"><span class="option-num">3</span><span class="correct-pill">✓ الإجابة الصحيحة</span></div><div class="option-body"><pre class="code-block" dir="ltr"><code>let stampNum = 5; let price = 6500;
+if (stampNum == 5) {
+    console.log(&quot;يتوفر خصم.&quot;);
+    price = price - 1000;
+}
+console.log(&quot;إجمالي الفاتورة هو كما يلي.&quot;);
+console.log(price);</code></pre></div></div><div class="option-card" data-correct="false"><div class="option-header"><span class="option-num">4</span></div><div class="option-body"><pre class="code-block" dir="ltr"><code>let stampNum = 5; let price = 6500;
+else (stampNum == 5) {
+    console.log(&quot;يتوفر خصم.&quot;);
+    price = price - 1000;
+}
+console.log(&quot;إجمالي الفاتورة هو كما يلي.&quot;);
+console.log(price);</code></pre></div></div>
+        </div>
+      </div>
+    </article>    <article class="question-card">
+      <header class="question-header">
+        <div class="question-title-wrap">
+          <span class="q-badge">س17</span>
+          <h3 class="q-prompt">حدد البرنامج الذي يقوم بإخراج ما يلي:</h3>
+        </div>
+        <div class="q-meta">
+          <span class="answer-summary">الإجابة: <strong>4</strong></span>
+        </div>
+      </header>
+      <div class="question-body">
+        <div class="question-content"><pre class="output-block" dir="auto">التصحيح مطلوب.</pre></div>
+        <div class="options-grid cols-2">
+          <div class="option-card" data-correct="false"><div class="option-header"><span class="option-num">1</span></div><div class="option-body"><pre class="code-block" dir="ltr"><code>let errorCount = 5;
+if (errorCount &gt; 0) {
+    console.log(&quot;لا حاجة للتصحيح.&quot;);
+} else {
+    console.log(&quot;التصحيح مطلوب.&quot;);
+}</code></pre></div></div><div class="option-card" data-correct="false"><div class="option-header"><span class="option-num">2</span></div><div class="option-body"><pre class="code-block" dir="ltr"><code>let errorCount = 5;
+if (errorCount = 0) {
+    console.log(&quot;لا حاجة للتصحيح.&quot;);
+} if {
+    console.log(&quot;التصحيح مطلوب.&quot;);
+}</code></pre></div></div><div class="option-card" data-correct="false"><div class="option-header"><span class="option-num">3</span></div><div class="option-body"><pre class="code-block" dir="ltr"><code>let errorCount = 5;
+if (errorCount == 0) {
+    console.log(&quot;لا حاجة للتصحيح.&quot;);
+} if {
+    console.log(&quot;التصحيح مطلوب.&quot;);
+}</code></pre></div></div><div class="option-card is-correct" data-correct="true"><div class="option-header"><span class="option-num">4</span><span class="correct-pill">✓ الإجابة الصحيحة</span></div><div class="option-body"><pre class="code-block" dir="ltr"><code>let errorCount = 5;
+if (errorCount == 0) {
+    console.log(&quot;لا حاجة للتصحيح.&quot;);
+} else {
+    console.log(&quot;التصحيح مطلوب.&quot;);
+}</code></pre></div></div>
+        </div>
+      </div>
+    </article>    <article class="question-card">
+      <header class="question-header">
+        <div class="question-title-wrap">
+          <span class="q-badge">س18</span>
+          <h3 class="q-prompt">حدد البرنامج الذي يقوم بإخراج ما يلي:</h3>
+        </div>
+        <div class="q-meta">
+          <span class="answer-summary">الإجابة: <strong>4</strong></span>
+        </div>
+      </header>
+      <div class="question-body">
+        <div class="question-content"><pre class="output-block" dir="auto">فوق المتوسط</pre></div>
+        <div class="options-grid cols-2">
+          <div class="option-card" data-correct="false"><div class="option-header"><span class="option-num">1</span></div><div class="option-body"><pre class="code-block" dir="ltr"><code>let score = 80;
+let average = 60;
+if (score &gt; average) {
+    console.log(&quot;أقل من المتوسط&quot;);
+} else {
+    console.log(&quot;فوق المتوسط&quot;);
+}</code></pre></div></div><div class="option-card" data-correct="false"><div class="option-header"><span class="option-num">2</span></div><div class="option-body"><pre class="code-block" dir="ltr"><code>let score = 80;
+let average = 60;
+if (score = average) {
+    console.log(&quot;أقل من المتوسط&quot;);
+} else {
+    console.log(&quot;فوق المتوسط&quot;);
+}</code></pre></div></div><div class="option-card" data-correct="false"><div class="option-header"><span class="option-num">3</span></div><div class="option-body"><pre class="code-block" dir="ltr"><code>let score = 80;
+let average = 60;
+if (score = average) {
+    console.log(&quot;أقل من المتوسط&quot;);
+} else if {
+    console.log(&quot;فوق المتوسط&quot;);
+}</code></pre></div></div><div class="option-card is-correct" data-correct="true"><div class="option-header"><span class="option-num">4</span><span class="correct-pill">✓ الإجابة الصحيحة</span></div><div class="option-body"><pre class="code-block" dir="ltr"><code>let score = 80;
+let average = 60;
+if (score &lt; average) {
+    console.log(&quot;أقل من المتوسط&quot;);
+} else {
+    console.log(&quot;فوق المتوسط&quot;);
+}</code></pre></div></div>
+        </div>
+      </div>
+    </article>    <article class="question-card">
+      <header class="question-header">
+        <div class="question-title-wrap">
+          <span class="q-badge">س19</span>
+          <h3 class="q-prompt">حدد البرنامج الذي يقوم بإخراج ما يلي:</h3>
+        </div>
+        <div class="q-meta">
+          <span class="answer-summary">الإجابة: <strong>1 أو 2</strong></span>
+        </div>
+      </header>
+      <div class="question-body">
+        <div class="question-content"><pre class="output-block" dir="auto">لقد تجاوز عدد الزوار هذا العام عدد العام الماضي.</pre></div>
+        <div class="options-grid cols-2">
+          <div class="option-card is-correct" data-correct="true"><div class="option-header"><span class="option-num">1</span><span class="correct-pill">✓ الإجابة الصحيحة</span></div><div class="option-body"><pre class="code-block" dir="ltr"><code>let visitors = 800;
+if (visitors &gt; 1000) {
+    console.log(&quot;عدد الزوار هذا العام تجاوز الألف زائر.&quot;);
+} else if (visitors &gt; 700) {
+    console.log(&quot;لقد تجاوز عدد الزوار هذا العام عدد العام الماضي.&quot;);
+} else {
+    console.log(&quot;عدد الزوار هذا العام أقل من العام الماضي.&quot;);
+}</code></pre></div></div><div class="option-card is-correct" data-correct="true"><div class="option-header"><span class="option-num">2</span><span class="correct-pill">✓ الإجابة الصحيحة</span></div><div class="option-body"><pre class="code-block" dir="ltr"><code>let visitors = 800;
+if (visitors &gt; 1000) {
+    console.log(&quot;عدد الزوار هذا العام تجاوز الألف زائر.&quot;);
+} else if (visitors &gt; 700) {
+    console.log(&quot;لقد تجاوز عدد الزوار هذا العام عدد العام الماضي.&quot;);
+} else {
+    console.log(&quot;عدد الزوار هذا العام أقل من العام الماضي.&quot;);
+}</code></pre></div></div><div class="option-card" data-correct="false"><div class="option-header"><span class="option-num">3</span></div><div class="option-body"><pre class="code-block" dir="ltr"><code>let visitors = 800;
+if (visitors &lt; 1000) {
+    console.log(&quot;عدد الزوار هذا العام تجاوز الألف زائر.&quot;);
+} else if (visitors &lt; 700) {
+    console.log(&quot;لقد تجاوز عدد الزوار هذا العام عدد العام الماضي.&quot;);
+} else {
+    console.log(&quot;عدد الزوار هذا العام أقل من العام الماضي.&quot;);
+}</code></pre></div></div><div class="option-card" data-correct="false"><div class="option-header"><span class="option-num">4</span></div><div class="option-body"><pre class="code-block" dir="ltr"><code>let visitors = 800;
+if (visitors &gt; 700) {
+    console.log(&quot;عدد الزوار هذا العام تجاوز الألف زائر.&quot;);
+} else if (visitors &gt; 1000) {
+    console.log(&quot;لقد تجاوز عدد الزوار هذا العام عدد العام الماضي.&quot;);
+} else {
+    console.log(&quot;عدد الزوار هذا العام أقل من العام الماضي.&quot;);
+}</code></pre></div></div>
+        </div>
+      </div>
+    </article>    <article class="question-card">
+      <header class="question-header">
+        <div class="question-title-wrap">
+          <span class="q-badge">س20</span>
+          <h3 class="q-prompt">حدد البرنامج الذي يقوم بإخراج ما يلي:</h3>
+        </div>
+        <div class="q-meta">
+          <span class="answer-summary">الإجابة: <strong>3</strong></span>
+        </div>
+      </header>
+      <div class="question-body">
+        <div class="question-content"><pre class="output-block" dir="auto">إنه الطول المناسب تمامًا.</pre></div>
+        <div class="options-grid cols-2">
+          <div class="option-card" data-correct="false"><div class="option-header"><span class="option-num">1</span></div><div class="option-body"><pre class="code-block" dir="ltr"><code>let screwLength = 15;
+if (screwLength &lt; 16) {
+    console.log(&quot;إنه طويل جدًا.&quot;);
+} else if (screwLength == 15) {
+    console.log(&quot;إنه الطول المناسب تمامًا.&quot;);
+} else {
+    console.log(&quot;إنه قصير جدًا.&quot;);
+}</code></pre></div></div><div class="option-card" data-correct="false"><div class="option-header"><span class="option-num">2</span></div><div class="option-body"><pre class="code-block" dir="ltr"><code>let screwLength = 15;
+if (screwLength &gt; 16) {
+    console.log(&quot;إنه طويل جدًا.&quot;);
+} else if (screwLength -- 15) {
+    console.log(&quot;إنه الطول المناسب تمامًا.&quot;);
+} else {
+    console.log(&quot;إنه قصير جدًا.&quot;);
+}</code></pre></div></div><div class="option-card is-correct" data-correct="true"><div class="option-header"><span class="option-num">3</span><span class="correct-pill">✓ الإجابة الصحيحة</span></div><div class="option-body"><pre class="code-block" dir="ltr"><code>let screwLength = 15;
+if (screwLength &gt; 16) {
+    console.log(&quot;إنه طويل جدًا.&quot;);
+} else if (screwLength == 15) {
+    console.log(&quot;إنه الطول المناسب تمامًا.&quot;);
+} else {
+    console.log(&quot;إنه قصير جدًا.&quot;);
+}</code></pre></div></div><div class="option-card" data-correct="false"><div class="option-header"><span class="option-num">4</span></div><div class="option-body"><pre class="code-block" dir="ltr"><code>let screwLength = 15;
+if (screwLength &gt; 16) {
+    console.log(&quot;إنه طويل جدًا.&quot;);
+} else if (screwLength &lt; 15) {
+    console.log(&quot;إنه الطول المناسب تمامًا.&quot;);
+} else {
+    console.log(&quot;إنه قصير جدًا.&quot;);
 }</code></pre></div></div>
         </div>
       </div>
