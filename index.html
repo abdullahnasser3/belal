@@ -70,6 +70,13 @@ body {
   opacity: 0.88;
 }
 
+.topbar-actions-wrap {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px;
+}
+
 .actions {
   display: flex;
   flex-wrap: wrap;
@@ -105,6 +112,19 @@ body {
 
 .btn-primary:hover {
   background: #15803d;
+}
+
+.btn-quiz {
+  background: #f59e0b;
+  border-color: #f59e0b;
+  color: #0f172a;
+  font-weight: 700;
+}
+
+.btn-quiz:hover {
+  background: #d97706;
+  border-color: #d97706;
+  color: #fff;
 }
 
 .controls-wrap {
@@ -484,14 +504,354 @@ body.searching .exam-section.has-matches {
   font-weight: 500;
 }
 
+/* Interactive Quiz Mode */
+.quiz-view {
+  display: none;
+  max-width: 960px;
+  margin: 14px auto 40px;
+  padding: 0 14px;
+}
+
+body.quiz-mode .controls-wrap,
+body.quiz-mode .container {
+  display: none !important;
+}
+
+body.quiz-mode .quiz-view {
+  display: block;
+}
+
+.quiz-toolbar {
+  background: #fff;
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  padding: 12px 14px;
+  margin-bottom: 12px;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+}
+
+.quiz-select-wrap {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px;
+  flex: 1;
+  min-width: 220px;
+}
+
+.quiz-select {
+  font-family: inherit;
+  font-size: 0.94rem;
+  font-weight: 600;
+  color: var(--navy);
+  background: #f8fafc;
+  border: 1.5px solid var(--border);
+  border-radius: 8px;
+  padding: 7px 10px;
+  flex: 1;
+  min-width: 190px;
+  max-width: 360px;
+}
+
+.quiz-toolbar-btns {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+
+.qbtn {
+  font-family: inherit;
+  font-size: 0.88rem;
+  font-weight: 600;
+  border-radius: 8px;
+  padding: 7px 13px;
+  cursor: pointer;
+  border: 1px solid var(--border);
+  background: #fff;
+  color: var(--text);
+  transition: all 0.15s ease;
+}
+
+.qbtn:hover:not(:disabled) {
+  border-color: var(--navy-light);
+  background: #f8fafc;
+}
+
+.qbtn:disabled {
+  opacity: 0.45;
+  cursor: not-allowed;
+}
+
+.qbtn-navy {
+  background: var(--navy);
+  border-color: var(--navy);
+  color: #fff;
+}
+
+.qbtn-navy:hover:not(:disabled) {
+  background: var(--navy-light);
+}
+
+.qbtn-green {
+  background: #16a34a;
+  border-color: #16a34a;
+  color: #fff;
+}
+
+.qbtn-green:hover:not(:disabled) {
+  background: #15803d;
+}
+
+.quiz-stats-bar {
+  background: #fff;
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  padding: 10px 14px;
+  margin-bottom: 12px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.quiz-score-row {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+}
+
+.quiz-pills {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+
+.qstat {
+  font-size: 0.84rem;
+  font-weight: 700;
+  padding: 3px 10px;
+  border-radius: 999px;
+  background: #eef2ff;
+  color: var(--navy);
+}
+
+.qstat-ok {
+  background: #dcfce7;
+  color: #15803d;
+}
+
+.qstat-bad {
+  background: #fee2e2;
+  color: #b91c1c;
+}
+
+.quiz-dots {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 5px;
+}
+
+.qdot {
+  width: 28px;
+  height: 28px;
+  border-radius: 7px;
+  border: 1px solid var(--border);
+  background: #f8fafc;
+  color: var(--text);
+  font-family: inherit;
+  font-size: 0.8rem;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.qdot.current {
+  border: 2px solid var(--navy);
+  box-shadow: 0 0 0 2px rgba(15, 36, 96, 0.14);
+}
+
+.qdot.correct {
+  background: #16a34a;
+  border-color: #16a34a;
+  color: #fff;
+}
+
+.qdot.wrong {
+  background: #dc2626;
+  border-color: #dc2626;
+  color: #fff;
+}
+
+.quiz-card {
+  background: #fff;
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 2px 8px rgba(15, 23, 42, 0.05);
+}
+
+.quiz-option-btn {
+  width: 100%;
+  text-align: inherit;
+  font-family: inherit;
+  border: 1.5px solid var(--border);
+  border-radius: 10px;
+  background: #fff;
+  padding: 10px 12px;
+  display: flex;
+  flex-direction: row;
+  align-items: flex-start;
+  gap: 10px;
+  cursor: pointer;
+  transition: all 0.15s ease;
+}
+
+.quiz-option-btn:hover:not(:disabled) {
+  border-color: var(--navy-light);
+  background: #f8fafc;
+}
+
+.quiz-option-btn:disabled {
+  cursor: default;
+}
+
+.quiz-option-btn.quiz-opt-correct {
+  background: #ecfdf5;
+  border-color: #16a34a;
+  box-shadow: inset 0 0 0 1px #16a34a;
+}
+
+.quiz-option-btn.quiz-opt-correct .option-num {
+  background: #16a34a;
+  color: #fff;
+}
+
+.quiz-option-btn.quiz-opt-wrong {
+  background: #fef2f2;
+  border-color: #dc2626;
+  box-shadow: inset 0 0 0 1px #dc2626;
+}
+
+.quiz-option-btn.quiz-opt-wrong .option-num {
+  background: #dc2626;
+  color: #fff;
+}
+
+.quiz-feedback {
+  margin-top: 12px;
+  padding: 10px 14px;
+  border-radius: 10px;
+  font-weight: 700;
+  font-size: 0.94rem;
+  display: none;
+}
+
+.quiz-feedback.visible {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+}
+
+.quiz-feedback.ok {
+  background: #ecfdf5;
+  border: 1px solid #86efac;
+  color: #15803d;
+}
+
+.quiz-feedback.bad {
+  background: #fef2f2;
+  border: 1px solid #fca5a5;
+  color: #b91c1c;
+}
+
+.quiz-nav-footer {
+  margin-top: 14px;
+  padding-top: 12px;
+  border-top: 1px solid var(--border);
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  gap: 8px;
+}
+
+.quiz-result-card {
+  display: none;
+  background: #fff;
+  border: 2px solid var(--navy);
+  border-radius: 14px;
+  padding: 20px;
+  margin-bottom: 14px;
+  text-align: center;
+}
+
+.quiz-result-card.visible {
+  display: block;
+}
+
+.quiz-result-score {
+  font-size: 2rem;
+  font-weight: 800;
+  color: var(--navy);
+  margin: 6px 0;
+}
+
+.quiz-result-badge {
+  display: inline-block;
+  padding: 5px 16px;
+  border-radius: 999px;
+  font-weight: 700;
+  font-size: 0.95rem;
+  margin-bottom: 12px;
+}
+
+.quiz-result-badge.pass {
+  background: #dcfce7;
+  color: #15803d;
+}
+
+.quiz-result-badge.fail {
+  background: #fee2e2;
+  color: #b91c1c;
+}
+
+.quiz-result-actions {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 8px;
+  margin-top: 12px;
+}
+
 @media screen and (max-width: 768px) {
   .topbar {
     position: static;
-    padding: 8px 14px;
+    padding: 8px 12px;
+  }
+
+  .topbar-inner {
+    flex-wrap: nowrap;
+    gap: 8px;
   }
 
   .brand h1 {
-    font-size: 1rem;
+    font-size: 0.95rem;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+  }
+
+  .btn-quiz {
+    padding: 6px 10px;
+    font-size: 0.8rem;
+    white-space: nowrap;
+    flex-shrink: 0;
   }
 
   .brand span,
@@ -562,6 +922,91 @@ body.searching .exam-section.has-matches {
     padding: 2px 8px;
     font-size: 0.74rem;
   }
+
+  .quiz-view {
+    margin: 8px auto 24px;
+    padding: 0 10px;
+  }
+
+  .quiz-toolbar {
+    padding: 7px 10px;
+    margin-bottom: 8px;
+    gap: 6px;
+    border-radius: 10px;
+  }
+
+  .quiz-select-wrap {
+    min-width: 0;
+  }
+
+  .quiz-select-wrap label {
+    display: none;
+  }
+
+  .quiz-select {
+    font-size: 0.82rem;
+    padding: 5px 8px;
+    min-width: 0;
+    max-width: none;
+  }
+
+  .qbtn {
+    padding: 5px 9px;
+    font-size: 0.78rem;
+  }
+
+  .quiz-stats-bar {
+    padding: 7px 10px;
+    margin-bottom: 8px;
+    gap: 6px;
+    border-radius: 10px;
+  }
+
+  .quiz-score-row {
+    flex-wrap: wrap;
+    gap: 5px;
+  }
+
+  .quiz-pills {
+    gap: 4px;
+  }
+
+  .qstat {
+    font-size: 0.72rem;
+    padding: 2px 6px;
+  }
+
+  .quiz-score-row .qbtn {
+    padding: 4px 8px;
+    font-size: 0.74rem;
+    white-space: nowrap;
+  }
+
+  .quiz-dots {
+    flex-wrap: nowrap;
+    overflow-x: auto;
+    -webkit-overflow-scrolling: touch;
+    scrollbar-width: none;
+    gap: 4px;
+    padding: 2px 0;
+  }
+
+  .quiz-dots::-webkit-scrollbar {
+    display: none;
+  }
+
+  .qdot {
+    width: 24px;
+    height: 24px;
+    font-size: 0.74rem;
+    border-radius: 6px;
+    flex-shrink: 0;
+  }
+
+  .quiz-option-btn {
+    padding: 8px 10px;
+    gap: 8px;
+  }
 }
 
 @media screen and (max-width: 640px) {
@@ -571,6 +1016,9 @@ body.searching .exam-section.has-matches {
 }
 
 @media print {
+  .quiz-view {
+    display: none !important;
+  }
   @page {
     size: A4;
     margin: 7mm 8mm;
@@ -699,9 +1147,12 @@ body.searching .exam-section.has-matches {
         <h1>اختبارات TOFAS — JavaScript Level 1</h1>
         <span>كل اختبار بشكل منفصل مع الأسئلة والاختيارات والإجابات الصحيحة (مهيأ للطباعة)</span>
       </div>
-      <div class="actions">
-        <button class="btn" type="button" onclick="printAllExams()">طباعة الكل</button>
-        <button class="btn btn-primary" type="button" onclick="printSelectedExam()">طباعة الاختبار المحدد / PDF</button>
+      <div class="topbar-actions-wrap">
+        <button class="btn btn-quiz" type="button" onclick="openQuizMode()">🎯 تجربة اختبار</button>
+        <div class="actions">
+          <button class="btn" type="button" onclick="printAllExams()">طباعة الكل</button>
+          <button class="btn btn-primary" type="button" onclick="printSelectedExam()">طباعة الاختبار المحدد / PDF</button>
+        </div>
       </div>
     </div>
   </header>
@@ -5168,6 +5619,45 @@ if (screwLength &gt; 16) {
     </section>
   </main>
 
+  <section id="quizView" class="quiz-view" aria-label="تجربة الاختبار">
+    <div class="quiz-toolbar">
+      <div class="quiz-select-wrap">
+        <label for="quizExamSelect" style="font-weight:700;font-size:0.9rem;">الاختبار:</label>
+        <select id="quizExamSelect" class="quiz-select" onchange="startQuiz(this.value)"></select>
+      </div>
+      <div class="quiz-toolbar-btns">
+        <button class="qbtn" type="button" onclick="restartQuiz()">إعادة</button>
+        <button class="qbtn qbtn-navy" type="button" onclick="closeQuizMode()">العودة للأسئلة</button>
+      </div>
+    </div>
+
+    <div id="quizResult" class="quiz-result-card">
+      <div id="quizResultBadge" class="quiz-result-badge"></div>
+      <div id="quizResultScore" class="quiz-result-score"></div>
+      <div id="quizResultDetails" style="color:var(--muted);font-size:0.95rem;"></div>
+      <div class="quiz-result-actions">
+        <button id="reviewWrongBtn" class="qbtn" type="button" onclick="jumpToFirstWrong()" style="display:none;">مراجعة أول خطأ</button>
+        <button class="qbtn qbtn-green" type="button" onclick="restartQuiz()">إعادة الاختبار</button>
+        <button class="qbtn qbtn-navy" type="button" onclick="closeQuizMode()">العودة لبنك الأسئلة</button>
+      </div>
+    </div>
+
+    <div class="quiz-stats-bar">
+      <div class="quiz-score-row">
+        <div class="quiz-pills">
+          <span id="qProgressStat" class="qstat"></span>
+          <span id="qCorrectStat" class="qstat qstat-ok"></span>
+          <span id="qWrongStat" class="qstat qstat-bad"></span>
+          <span id="qPercentStat" class="qstat"></span>
+        </div>
+        <button class="qbtn qbtn-green" type="button" onclick="showFinalResult()">إنهاء وعرض النتيجة</button>
+      </div>
+      <div id="quizDots" class="quiz-dots"></div>
+    </div>
+
+    <div id="quizCard" class="quiz-card"></div>
+  </section>
+
   <script>
     function normalizeText(str) {
       return (str || '')
@@ -5268,6 +5758,329 @@ if (screwLength &gt; 16) {
     window.addEventListener('afterprint', () => {
       document.body.classList.remove('print-all');
     });
+
+    // === Interactive Quiz Mode ===
+    const quizExams = [];
+    document.querySelectorAll('.exam-section').forEach(sec => {
+      const questions = [];
+      sec.querySelectorAll('.question-card').forEach((card, idx) => {
+        const promptEl = card.querySelector('.q-prompt');
+        const contentEl = card.querySelector('.question-content');
+        const options = [];
+        card.querySelectorAll('.option-card').forEach(optEl => {
+          const numEl = optEl.querySelector('.option-num');
+          const bodyEl = optEl.querySelector('.option-body');
+          options.push({
+            id: numEl ? numEl.textContent.trim() : '',
+            bodyHtml: bodyEl ? bodyEl.innerHTML : '',
+            isCorrect: optEl.dataset.correct === 'true'
+          });
+        });
+        questions.push({
+          number: idx + 1,
+          examTitle: sec.dataset.examTitle || sec.id,
+          prompt: promptEl ? promptEl.textContent : '',
+          contentHtml: contentEl ? contentEl.innerHTML : '',
+          options
+        });
+      });
+      quizExams.push({
+        id: sec.id,
+        title: sec.dataset.examTitle || sec.id,
+        questions
+      });
+    });
+
+    const quizSelect = document.getElementById('quizExamSelect');
+    quizExams.forEach(ex => {
+      const opt = document.createElement('option');
+      opt.value = ex.id;
+      opt.textContent = ex.title + ' (' + ex.questions.length + ' سؤال)';
+      quizSelect.appendChild(opt);
+    });
+    const randOpt = document.createElement('option');
+    randOpt.value = 'random20';
+    randOpt.textContent = 'اختبار شامل عشوائي (20 سؤالاً من كل الاختبارات)';
+    quizSelect.appendChild(randOpt);
+
+    let quizState = {
+      examId: 'exam1',
+      questions: [],
+      answers: [],
+      currentIndex: 0
+    };
+
+    function openQuizMode() {
+      const activeTab = document.querySelector('.tab-btn.active');
+      const activeId = activeTab ? activeTab.dataset.target : (quizExams[0] ? quizExams[0].id : 'exam1');
+      document.body.classList.add('quiz-mode');
+      quizSelect.value = activeId;
+      startQuiz(activeId);
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+    }
+
+    function closeQuizMode() {
+      document.body.classList.remove('quiz-mode');
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+    }
+
+    function startQuiz(examId) {
+      let pool = [];
+      if (examId === 'random20') {
+        const all = [];
+        quizExams.forEach(ex => ex.questions.forEach(q => all.push(q)));
+        for (let i = all.length - 1; i > 0; i--) {
+          const j = Math.floor(Math.random() * (i + 1));
+          const tmp = all[i];
+          all[i] = all[j];
+          all[j] = tmp;
+        }
+        pool = all.slice(0, 20);
+      } else {
+        const found = quizExams.find(ex => ex.id === examId) || quizExams[0];
+        pool = found ? found.questions.slice() : [];
+      }
+
+      quizState = {
+        examId: examId,
+        questions: pool,
+        answers: new Array(pool.length).fill(null),
+        currentIndex: 0
+      };
+      document.getElementById('quizResult').classList.remove('visible');
+      renderQuiz();
+    }
+
+    function restartQuiz() {
+      startQuiz(quizState.examId);
+    }
+
+    function goToQuizQuestion(idx) {
+      if (idx < 0 || idx >= quizState.questions.length) return;
+      quizState.currentIndex = idx;
+      renderQuiz();
+    }
+
+    function submitQuizAnswer(optionIdx) {
+      const idx = quizState.currentIndex;
+      if (quizState.answers[idx] !== null) return;
+      const q = quizState.questions[idx];
+      const chosen = q.options[optionIdx];
+      quizState.answers[idx] = {
+        chosenIdx: optionIdx,
+        isCorrect: Boolean(chosen && chosen.isCorrect)
+      };
+      renderQuiz();
+
+      const allAnswered = quizState.answers.every(a => a !== null);
+      if (allAnswered) {
+        showFinalResult();
+      }
+    }
+
+    function showFinalResult() {
+      const total = quizState.questions.length || 1;
+      let correctCount = 0;
+      let wrongCount = 0;
+      quizState.answers.forEach(a => {
+        if (a) {
+          if (a.isCorrect) correctCount++;
+          else wrongCount++;
+        }
+      });
+      const unanswered = total - correctCount - wrongCount;
+      const pct = Math.round((correctCount / total) * 100);
+      const passed = pct >= 60;
+
+      const badge = document.getElementById('quizResultBadge');
+      badge.textContent = passed ? 'ناجح ✓ ممتاز!' : 'تحتاج لمراجعة إضافية';
+      badge.className = 'quiz-result-badge ' + (passed ? 'pass' : 'fail');
+
+      document.getElementById('quizResultScore').textContent = correctCount + ' / ' + total + ' (' + pct + '%)';
+      document.getElementById('quizResultDetails').textContent =
+        'إجابات صحيحة: ' + correctCount + '  |  إجابات خاطئة: ' + wrongCount + '  |  بدون إجابة: ' + unanswered;
+
+      document.getElementById('reviewWrongBtn').style.display = wrongCount > 0 ? 'inline-block' : 'none';
+      const resultCard = document.getElementById('quizResult');
+      resultCard.classList.add('visible');
+      resultCard.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
+    }
+
+    function jumpToFirstWrong() {
+      const firstWrongIdx = quizState.answers.findIndex(a => a && !a.isCorrect);
+      if (firstWrongIdx !== -1) {
+        quizState.currentIndex = firstWrongIdx;
+        renderQuiz();
+      }
+    }
+
+    function renderQuiz() {
+      const total = quizState.questions.length;
+      if (total === 0) return;
+
+      const idx = quizState.currentIndex;
+      const q = quizState.questions[idx];
+      const ans = quizState.answers[idx];
+
+      let answeredCount = 0;
+      let correctCount = 0;
+      let wrongCount = 0;
+      quizState.answers.forEach(a => {
+        if (a) {
+          answeredCount++;
+          if (a.isCorrect) correctCount++;
+          else wrongCount++;
+        }
+      });
+      const pct = answeredCount > 0 ? Math.round((correctCount / answeredCount) * 100) : 0;
+
+      document.getElementById('qProgressStat').textContent = 'السؤال ' + (idx + 1) + ' / ' + total;
+      document.getElementById('qCorrectStat').textContent = 'صحيح: ' + correctCount;
+      document.getElementById('qWrongStat').textContent = 'خطأ: ' + wrongCount;
+      document.getElementById('qPercentStat').textContent = 'النتيجة: ' + pct + '%';
+
+      const dotsEl = document.getElementById('quizDots');
+      dotsEl.innerHTML = '';
+      for (let i = 0; i < total; i++) {
+        const dot = document.createElement('button');
+        dot.type = 'button';
+        dot.className = 'qdot';
+        if (i === idx) dot.classList.add('current');
+        const a = quizState.answers[i];
+        if (a) dot.classList.add(a.isCorrect ? 'correct' : 'wrong');
+        dot.textContent = String(i + 1);
+        dot.onclick = () => goToQuizQuestion(i);
+        dotsEl.appendChild(dot);
+      }
+
+      const activeDot = dotsEl.querySelector('.qdot.current');
+      if (activeDot && dotsEl.scrollWidth > dotsEl.clientWidth) {
+        dotsEl.scrollTo({
+          left: activeDot.offsetLeft - dotsEl.clientWidth / 2 + activeDot.offsetWidth / 2,
+          behavior: 'smooth'
+        });
+      }
+
+      const cardEl = document.getElementById('quizCard');
+      cardEl.innerHTML = '';
+
+      const header = document.createElement('div');
+      header.className = 'question-header';
+      const titleWrap = document.createElement('div');
+      titleWrap.className = 'question-title-wrap';
+      const badge = document.createElement('span');
+      badge.className = 'q-badge';
+      badge.textContent = 'س' + (idx + 1);
+      const h3 = document.createElement('h3');
+      h3.className = 'q-prompt';
+      h3.textContent = q.prompt;
+      titleWrap.appendChild(badge);
+      titleWrap.appendChild(h3);
+      header.appendChild(titleWrap);
+
+      if (quizState.examId === 'random20') {
+        const exChip = document.createElement('span');
+        exChip.className = 'stat-chip';
+        exChip.textContent = q.examTitle;
+        header.appendChild(exChip);
+      }
+      cardEl.appendChild(header);
+
+      const body = document.createElement('div');
+      body.className = 'question-body';
+
+      if (q.contentHtml) {
+        const contentBox = document.createElement('div');
+        contentBox.className = 'question-content';
+        contentBox.innerHTML = q.contentHtml;
+        body.appendChild(contentBox);
+      }
+
+      const grid = document.createElement('div');
+      grid.className = 'options-grid cols-2';
+
+      const correctIds = [];
+      q.options.forEach((opt, optIdx) => {
+        if (opt.isCorrect) correctIds.push(opt.id);
+        const btn = document.createElement('button');
+        btn.type = 'button';
+        btn.className = 'quiz-option-btn';
+        btn.disabled = ans !== null;
+
+        if (ans !== null) {
+          if (opt.isCorrect) {
+            btn.classList.add('quiz-opt-correct');
+          } else if (ans.chosenIdx === optIdx) {
+            btn.classList.add('quiz-opt-wrong');
+          }
+        }
+
+        const headerDiv = document.createElement('div');
+        headerDiv.className = 'option-header';
+        const numSpan = document.createElement('span');
+        numSpan.className = 'option-num';
+        numSpan.textContent = opt.id;
+        headerDiv.appendChild(numSpan);
+
+        const bodyDiv = document.createElement('div');
+        bodyDiv.className = 'option-body';
+        bodyDiv.innerHTML = opt.bodyHtml;
+
+        btn.appendChild(headerDiv);
+        btn.appendChild(bodyDiv);
+        btn.onclick = () => submitQuizAnswer(optIdx);
+        grid.appendChild(btn);
+      });
+      body.appendChild(grid);
+
+      const fb = document.createElement('div');
+      fb.className = 'quiz-feedback';
+      if (ans !== null) {
+        fb.classList.add('visible', ans.isCorrect ? 'ok' : 'bad');
+        const msg = document.createElement('span');
+        msg.textContent = ans.isCorrect
+          ? '✓ إجابة صحيحة! أحسنت.'
+          : '✗ إجابة خاطئة — الإجابة الصحيحة هي الاختيار رقم: ' + correctIds.join(' أو ');
+        fb.appendChild(msg);
+
+        if (idx < total - 1) {
+          const nextQuick = document.createElement('button');
+          nextQuick.type = 'button';
+          nextQuick.className = 'qbtn qbtn-navy';
+          nextQuick.textContent = 'السؤال التالي ←';
+          nextQuick.onclick = () => goToQuizQuestion(idx + 1);
+          fb.appendChild(nextQuick);
+        }
+      }
+      body.appendChild(fb);
+
+      const navFooter = document.createElement('div');
+      navFooter.className = 'quiz-nav-footer';
+
+      const prevBtn = document.createElement('button');
+      prevBtn.type = 'button';
+      prevBtn.className = 'qbtn';
+      prevBtn.textContent = '→ السؤال السابق';
+      prevBtn.disabled = idx === 0;
+      prevBtn.onclick = () => goToQuizQuestion(idx - 1);
+
+      const nextBtn = document.createElement('button');
+      nextBtn.type = 'button';
+      nextBtn.className = 'qbtn qbtn-navy';
+      if (idx < total - 1) {
+        nextBtn.textContent = 'السؤال التالي ←';
+        nextBtn.onclick = () => goToQuizQuestion(idx + 1);
+      } else {
+        nextBtn.textContent = 'عرض النتيجة النهائية';
+        nextBtn.onclick = showFinalResult;
+      }
+
+      navFooter.appendChild(prevBtn);
+      navFooter.appendChild(nextBtn);
+      body.appendChild(navFooter);
+
+      cardEl.appendChild(body);
+    }
   </script>
 </body>
 </html>
