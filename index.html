@@ -421,17 +421,6 @@ body.searching .exam-section.has-matches {
   box-shadow: inset 0 0 0 1px var(--green-border);
 }
 
-body.hide-answers .option-card.is-correct {
-  background: #fff;
-  border-color: var(--border);
-  box-shadow: none;
-}
-
-body.hide-answers .correct-pill,
-body.hide-answers .answer-summary {
-  display: none;
-}
-
 .option-header {
   display: flex;
   flex-direction: column;
@@ -461,11 +450,6 @@ body.hide-answers .answer-summary {
 .option-card.is-correct .option-num {
   background: var(--green-border);
   color: #fff;
-}
-
-body.hide-answers .option-card.is-correct .option-num {
-  background: #e2e8f0;
-  color: var(--text);
 }
 
 .correct-pill {
@@ -498,6 +482,86 @@ body.hide-answers .option-card.is-correct .option-num {
   font-family: inherit;
   font-size: 0.9rem;
   font-weight: 500;
+}
+
+@media screen and (max-width: 768px) {
+  .topbar {
+    position: static;
+    padding: 8px 14px;
+  }
+
+  .brand h1 {
+    font-size: 1rem;
+  }
+
+  .brand span,
+  .actions,
+  .exam-meta-line {
+    display: none !important;
+  }
+
+  .controls-wrap {
+    margin-top: 8px;
+    padding: 0 10px;
+    gap: 8px;
+  }
+
+  .search-bar {
+    padding: 5px 10px;
+    border-radius: 10px;
+  }
+
+  .search-input {
+    font-size: 0.88rem;
+    min-width: 0;
+  }
+
+  .tabs-bar {
+    flex-wrap: nowrap;
+    overflow-x: auto;
+    -webkit-overflow-scrolling: touch;
+    scrollbar-width: none;
+    gap: 6px;
+    padding-bottom: 2px;
+  }
+
+  .tabs-bar::-webkit-scrollbar {
+    display: none;
+  }
+
+  .tab-btn {
+    padding: 6px 11px;
+    font-size: 0.82rem;
+    border-radius: 8px;
+    white-space: nowrap;
+    flex-shrink: 0;
+  }
+
+  .container {
+    margin: 8px auto 24px;
+    padding: 0 10px;
+  }
+
+  .exam-header-card {
+    padding: 8px 12px;
+    margin-bottom: 10px;
+    border-radius: 10px;
+    gap: 6px;
+  }
+
+  .exam-header-card h2 {
+    font-size: 0.96rem;
+    margin: 0;
+  }
+
+  .exam-stats {
+    gap: 5px;
+  }
+
+  .stat-chip {
+    padding: 2px 8px;
+    font-size: 0.74rem;
+  }
 }
 
 @media screen and (max-width: 640px) {
@@ -636,7 +700,6 @@ body.hide-answers .option-card.is-correct .option-num {
         <span>كل اختبار بشكل منفصل مع الأسئلة والاختيارات والإجابات الصحيحة (مهيأ للطباعة)</span>
       </div>
       <div class="actions">
-        <button class="btn" type="button" onclick="toggleAnswers()" id="toggleBtn">إخفاء الإجابات</button>
         <button class="btn" type="button" onclick="printAllExams()">طباعة الكل</button>
         <button class="btn btn-primary" type="button" onclick="printSelectedExam()">طباعة الاختبار المحدد / PDF</button>
       </div>
@@ -5190,11 +5253,6 @@ if (screwLength &gt; 16) {
       input.value = '';
       handleSearch('');
       input.focus();
-    }
-
-    function toggleAnswers() {
-      const hidden = document.body.classList.toggle('hide-answers');
-      document.getElementById('toggleBtn').textContent = hidden ? 'إظهار الإجابات' : 'إخفاء الإجابات';
     }
 
     function printSelectedExam() {
